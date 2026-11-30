@@ -24,3 +24,7 @@ ZINE MIN'YO ABC とその周辺制作物の monorepo（2026-11-30 再編）。�
 - 2026-11-05 zine 企画書・原稿メモを追加
 - 2026-11-08 neo-minyo-land をハブとする再編で land へ統合（この repo は移転案内のみに）
 - 2026-11-30 民謡ABC専用の monorepo として再編。本誌（land `editorial/zine/`）・レシート（bonsai/minyo-abc-receipt）・コンテンツ（land `editorial/`）を集約
+
+## 関連repo（疎結合の連携）
+
+民謡の4repoはコードをimportし合わず、契約とリンクだけでつながる。役割分担と共有契約は [RELATED.md](RELATED.md) を参照（登録簿と契約の正本はハブ neo-minyo-land の docs/repo-map）。

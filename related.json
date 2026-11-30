@@ -1,0 +1,29 @@
+{
+ "repo": "bonsai/min-yoh-abc",
+ "url": "https://github.com/bonsai/min-yoh-abc",
+ "role": "出版 ― ZINE MIN'YO ABC 本誌・号外レシート・教材コンテンツの monorepo（正本）",
+ "links": [
+  {
+   "repo": "bonsai/neo-minyo-land",
+   "url": "https://github.com/bonsai/neo-minyo-land",
+   "relation": "ハブ。登録簿 repo-map と共有契約の正本"
+  },
+  {
+   "repo": "bonsai/kaidou-minyou",
+   "url": "https://github.com/bonsai/kaidou-minyou",
+   "relation": "題材の場所（スポット・ルート）の正本"
+  },
+  {
+   "repo": "bonsai/zenkoku-seiha",
+   "url": "https://github.com/bonsai/zenkoku-seiha",
+   "relation": "題材の曲・音源・ボーンデータの正本"
+  }
+ ],
+ "shared_keys": [
+  "prefecture_jis_code",
+  "prefecture_name",
+  "cross_ref:<repo>:<id-or-path>"
+ ],
+ "contract_canonical": "bonsai/neo-minyo-land:docs/repo-map.json",
+ "public_data": "zine/zine-data.json（本誌データ）、receipt/（号外）、content/（教材・原稿）"
+}
