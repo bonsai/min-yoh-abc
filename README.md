@@ -1,27 +1,26 @@
-# MyoABC（移転しました）
+# 民謡ABC（min-yoh-abc）— monorepo
 
-このリポジトリの内容は、2026-11-08 の民謡プロジェクト再編で **[bonsai/neo-minyo-land](https://github.com/bonsai/neo-minyo-land)** へ統合されました。
-今後の編集・Issue・デプロイはすべて land 側で行います（DBはひとつ、デプロイもひとつ）。
+ZINE MIN'YO ABC とその周辺制作物の monorepo（2026-11-30 再編）。民謡ABCの正本はこのリポジトリ。
 
-## 移転先マップ（land 内部の部門）
+## 構成
 
-| 旧 min-yoh-abc の置き場 | 移転先（neo-minyo-land） |
+| 置き場 | 内容 |
 |---|---|
-| `magazine/`（zine・WEB BOOK・企画書・クイズ正本） | `editorial/`（編集部） |
-| `songs/`（曲データ・schema） | `songs/`（そのまま） |
-| `songs/quiz/`（レシート型・民謡クイズPWA） | `school/quiz/`（スクール） |
-| `songs/vote/`（投票PWA） | `songs/vote/`（そのまま） |
-| （旧 bonsai/neo-minyo の playlist.json） | `radio/`（ラジオ）／運用は land Issue #23 |
-| （旧 bonsai/minyo-db のIssue 3件） | land Issue #24–#26（スクール／民謡カード） |
+| `zine/` | 本誌 ZINE MIN'YO ABC（`zine-data.json` が正本、ビルドスクリプト、原稿、成果物） |
+| `receipt/` | 号外レシート／まきもの（ReceiptLine 正本、A3割り付け、印刷アニメ） |
+| `content/` | クイズ・企画書・原稿記録（安来節・おてもやん・江州音頭ほか） |
+| `docs/` | 提案・方針ドキュメント（アーカイブ） |
+| `index.html` | 案内ページ（GitHub Pages で公開） |
 
-## このリポジトリに残っているもの
+## 正本ルール
 
-- `docs/` — 過去の提案・方針ドキュメント（アーカイブ）
-- `index.html` — 移転案内ページ（GitHub Pages で公開）
-- Issue #1 — 移転時点で open のまま保留（land 側で扱うか未決定）
+- 民謡ABC（本誌・号外・コンテンツ）の正本はこの repo に置く。
+- neo-minyo-land は民謡全体のハブとして別に存続する。ABC の成果物はここを正とし、land 側の `editorial/` は移行元（今後の編集はここで行う）。
+- 民謡レーダー（bonsai/kaidou-minyou）は別アプリのため対象外。
 
 ## 経緯
 
 - 2026-10-12 リポジトリ作成（民謡の書誌・教材／出版プロジェクト）
-- 2026-11-05 zine 企画書・原稿メモを追加、Private 化
-- 2026-11-08 Public に復帰 → 同日、neo-minyo-land をハブとする monorepo へ再編・移転
+- 2026-11-05 zine 企画書・原稿メモを追加
+- 2026-11-08 neo-minyo-land をハブとする再編で land へ統合（この repo は移転案内のみに）
+- 2026-11-30 民謡ABC専用の monorepo として再編。本誌（land `editorial/zine/`）・レシート（bonsai/minyo-abc-receipt）・コンテンツ（land `editorial/`）を集約
