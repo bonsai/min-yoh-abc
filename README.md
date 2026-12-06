@@ -6,11 +6,14 @@ ZINE MIN'YO ABC とその周辺制作物の monorepo（2026-11-30 再編）。�
 
 | 置き場 | 内容 |
 |---|---|
-| `zine/` | 本誌 ZINE MIN'YO ABC（`zine-data.json` が正本、ビルドスクリプト、原稿、成果物） |
-| `receipt/` | 号外レシート／まきもの（ReceiptLine 正本、A3割り付け、印刷アニメ） |
-| `content/` | クイズ・企画書・原稿記録（安来節・おてもやん・江州音頭ほか） |
+| `content/` | 原稿・資料の源泉（クイズ・企画書・原稿記録、寄稿 `columns/`、画像・資料 PDF `assets/`） |
+| `products/zine/` | 本誌 ZINE MIN'YO ABC（`zine-data.json` が正本、ビルドスクリプト、原稿、成果物） |
+| `products/receipt/` | 号外レシート／まきもの（ReceiptLine 正本、A3割り付け、印刷アニメ、寄稿依頼 `requests/`） |
 | `docs/` | 提案・方針ドキュメント（アーカイブ） |
+| `publish/` | 公開物の最終形（ビルド成果物のリリース置き場） |
 | `index.html` | 案内ページ（GitHub Pages で公開） |
+
+外部から頂いた素材・旧版ファイルは `_archive/`（git 管理外）に退避。
 
 ## 正本ルール
 
@@ -25,6 +28,3 @@ ZINE MIN'YO ABC とその周辺制作物の monorepo（2026-11-30 再編）。�
 - 2026-11-08 neo-minyo-land をハブとする再編で land へ統合（この repo は移転案内のみに）
 - 2026-11-30 民謡ABC専用の monorepo として再編。本誌（land `editorial/zine/`）・レシート（bonsai/minyo-abc-receipt）・コンテンツ（land `editorial/`）を集約
 
-## 関連repo（疎結合の連携）
-
-民謡の4repoはコードをimportし合わず、契約とリンクだけでつながる。役割分担と共有契約は [RELATED.md](RELATED.md) を参照（登録簿と契約の正本はハブ neo-minyo-land の docs/repo-map）。
